@@ -17,6 +17,9 @@ npm run start:dup      # Day 17 duplicate-trade bug → http://localhost:4200
 | `projects/bug-pack` | T16-Ex2: blotter + cargo detail with 10 planted bugs. Read `projects/bug-pack/SYMPTOMS.md`. |
 | `projects/capture` | T17-Ex1 (trade capture form, counterparty typeahead) and T17-Ex3 (blotter, interceptors). |
 | `projects/blotter-dup` | T17-Ex2: the blotter the trader complained about. Evidence in `exercises/day17/ex2-evidence/`. |
+| `practice/typescript/hedge` | TS-P7: plain TypeScript (hedge lots). |
+| `practice/javascript/boiloff` | JS-P8: plain JavaScript (boil-off variance). |
+| `csharp/T13-Ex1` | T13-Ex1: C# trade model (.NET 8, builds offline). |
 | `tools/mock-api.mjs` | Mock API: counterparties (1–3 s latency), trades (honours `Idempotency-Key`), prices. Add `?fail=1` to any URL for a 500. |
 | `shared/data` | `met-26-031.json` (trade, hedge, cargo, 6 events) and `malformed-payloads.json` (2 bad payloads). Served at `/data/...`. |
 | `tools/check-no-any.mjs` | `npm run check:no-any`: fails on any use of the `any` type. |
@@ -87,3 +90,13 @@ Work in `projects/capture/src/app/`. New input: `shared/data/day17-new-trades.js
 | 5 | An amendment keeps the trade ID, bumps the version and adds no row. | `blotter/trade-store.ts` |
 
 Hand in a blotter screenshot with the 5 new trades handled correctly.
+
+## Other tracks
+
+Not everything is Angular. Each folder has its own README with the steps.
+
+| Exercise | Track | Folder | Branch | Check your work |
+|---|---|---|---|---|
+| T13-Ex1 · C# trade model | C# | `csharp/T13-Ex1` | `ex/T13-ex1` | `dotnet run --project csharp/T13-Ex1/TradeConsole` |
+| TS-P7 · Hedge lots | TypeScript | `practice/typescript/hedge` | `ex/TS-p7` | `npx vitest run practice/typescript/hedge` |
+| JS-P8 · Boil-off variance | JavaScript | `practice/javascript/boiloff` | `ex/JS-p8` | `npx vitest run practice/javascript/boiloff` |

@@ -1,0 +1,21 @@
+Id,Type,Counterparty,Volume,Price,TradeDate,FreightPerUnit
+T-001,Physical,Meridian LNG Supply,150000,6.18,2027-01-04,0.45
+T-002,Financial,Hoshino Gas,120000,9.70,2027-01-04,
+T-003,Physical,Atlas Energy,80000,6.25,2027-01-05,0.40
+T-004,Financial,Northwind Trading,51250,9.55,2027-01-05,
+T-005,Physical,Cedar LNG,30000,6.31,2027-01-06,0.50
+T-006,Physical,Baltic Gas,abc,6.20,2027-01-06,0.45
+T-007,Financial,Quayside Energy,25000,9.62,2027-01-07,
+T-008,Physical,Harbor Fuels,60000,6.10,2027-01-07,0.38
+T-009,Financial,Jade Commodities,45000,9.80,2027-01-08,
+T-010,Physical,Kestrel Oil,70000,6.05,2027-01-08,0.42
+T-011,Financial,Orion Utilities,40000,9.75,2027-02-30,
+T-012,Physical,Pacific Basin LNG,90000,6.22,2027-01-11,0.47
+T-013,Financial,Riverton Gas,35000,9.66,2027-01-11,
+T-014,Physical,Delta Shipping,55000,6.15,2027-01-12,0.44
+T-015,,Eastgate Power,20000,9.58,2027-01-12,
+T-016,Financial,Fjord Trading,65000,9.71,2027-01-13,
+T-017,Physical,Global Gas Partners,100000,6.28,2027-01-13,0.46
+T-018,Financial,Hokkaido Utilities,30000,9.69,2027-01-14,
+T-019,Physical,Ionic Energy,40000,6.12,2027-01-14,0.41
+T-020,Financial,Hoshino Shipping,50000,9.74,2027-01-15,
