@@ -1,0 +1,19 @@
+[
+  {
+    "kind": "event",
+    "note": "Delayed event with hours sent as a string",
+    "payload": { "type": "Delayed", "at": "2026-03-09T14:00:00Z", "hours": "6", "reason": "Fog at the pilot station" }
+  },
+  {
+    "kind": "cargo",
+    "note": "Cargo whose nested vessel is an empty object",
+    "payload": {
+      "id": "MET-26-031",
+      "vessel": {},
+      "status": "Discharging",
+      "eta": "2026-03-10T06:00:00Z",
+      "norTenderedAt": "2026-03-10T08:00:00Z",
+      "laytimeAllowedHours": 36
+    }
+  }
+]

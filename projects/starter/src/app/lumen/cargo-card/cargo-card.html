@@ -1,0 +1,5 @@
+<section class="cargo-card">
+  <!-- T16-Ex1: show cargo id, vessel, status, laytime remaining and P&L per bbl (via usdPerBbl) -->
+  <p>Laytime remaining: {{ laytimeRemainingHours() }} h</p>
+  <p>P&amp;L: {{ pnlPerBbl() | usdPerBbl }}</p>
+</section>

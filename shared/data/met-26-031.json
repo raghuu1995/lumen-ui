@@ -1,0 +1,36 @@
+{
+  "trade": {
+    "id": "T-26-031",
+    "cargoId": "MET-26-031",
+    "counterparty": "Meridian LNG Supply",
+    "buyPriceUsdPerBbl": 78.40,
+    "sellPriceUsdPerBbl": 81.15,
+    "volumeMmbtu": 4312500,
+    "status": "Approved"
+  },
+  "hedge": {
+    "id": "H-26-031",
+    "cargoId": "MET-26-031",
+    "instrument": "HH futures",
+    "lots": 375,
+    "lotSizeMmbtu": 10000,
+    "exposureMmbtu": 4312500,
+    "resultUsdPerBbl": -0.60
+  },
+  "cargo": {
+    "id": "MET-26-031",
+    "vessel": { "name": "Meridian Spirit", "imo": "9876543" },
+    "status": "Discharging",
+    "eta": "2026-03-10T06:00:00Z",
+    "norTenderedAt": "2026-03-10T08:00:00Z",
+    "laytimeAllowedHours": 36
+  },
+  "events": [
+    { "type": "Loaded", "at": "2026-02-24T10:00:00Z", "volumeMmbtu": 4312500 },
+    { "type": "Delayed", "at": "2026-03-09T14:00:00Z", "hours": 6, "reason": "Fog at the pilot station" },
+    { "type": "Delayed", "at": "2026-03-10T03:00:00Z", "hours": 4, "reason": "Berth occupied" },
+    { "type": "Discharged", "at": "2026-03-11T14:00:00Z", "volumeMmbtu": 4206660 },
+    { "type": "Invoiced", "at": "2026-03-12T09:00:00Z", "invoiceId": "INV-26-031-P", "amountUsd": 31250000 },
+    { "type": "Invoiced", "at": "2026-03-20T09:00:00Z", "invoiceId": "INV-26-031-F", "amountUsd": 30486210 }
+  ]
+}

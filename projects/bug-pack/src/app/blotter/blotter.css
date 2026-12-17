@@ -1,0 +1,4 @@
+table { border-collapse: collapse; margin: 1rem 0; }
+th, td { padding: 0.35rem 0.75rem; border-bottom: 1px solid #ddd; text-align: left; }
+.num { text-align: right; }
+tr { cursor: pointer; }

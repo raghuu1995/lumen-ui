@@ -1,0 +1,28 @@
+# Runs on every push in the trainee repos: the same build and `any` checks the trainers use.
+# The hidden tests run in the trainers' repo; their result appears as a "lumen-grading/..." check on your commit.
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx ng build starter
+      - run: npx ng build bug-pack
+      - name: No any in the starter
+        run: node tools/check-no-any.mjs projects/starter/src
+      - name: No any in the bug pack (only on the Find the Bug branch)
+        if: startsWith(github.ref_name, 'ex/T16-ex2')
+        run: node tools/check-no-any.mjs projects/bug-pack/src
