@@ -17,7 +17,8 @@
     "start:capture": "ng serve capture",
     "start:dup": "ng serve blotter-dup",
     "test:capture": "ng test capture --watch=false",
-    "test:dup": "ng test blotter-dup --watch=false"
+    "test:dup": "ng test blotter-dup --watch=false",
+    "doctor": "node tools/doctor.mjs"
   },
   "private": true,
   "dependencies": {
