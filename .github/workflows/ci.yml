@@ -23,6 +23,13 @@ jobs:
       - run: npx ng build bug-pack
       - run: npx ng build capture
       - run: npx ng build blotter-dup
+      - name: Type-check the TypeScript practice exercises
+        run: npx tsc -p practice/typescript/hedge
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - name: Build the C# exercises
+        run: dotnet build csharp/T13-Ex1/TradeConsole
       - name: No any in the starter, capture and blotter-dup apps
         run: node tools/check-no-any.mjs projects/starter/src projects/capture/src projects/blotter-dup/src
       - name: No any in the bug pack (only on the Find the Bug branch)
