@@ -12,7 +12,12 @@
     "build:bugs": "ng build bug-pack",
     "test:starter": "ng test starter --watch=false",
     "test:bugs": "ng test bug-pack --watch=false",
-    "check:no-any": "node tools/check-no-any.mjs projects/starter/src projects/bug-pack/src"
+    "check:no-any": "node tools/check-no-any.mjs projects/starter/src projects/bug-pack/src projects/capture/src projects/blotter-dup/src",
+    "mock": "node tools/mock-api.mjs",
+    "start:capture": "ng serve capture",
+    "start:dup": "ng serve blotter-dup",
+    "test:capture": "ng test capture --watch=false",
+    "test:dup": "ng test blotter-dup --watch=false"
   },
   "private": true,
   "dependencies": {

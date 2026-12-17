@@ -1,0 +1,29 @@
+<h2>Capture a trade</h2>
+<form [formGroup]="form" (ngSubmit)="submit()" class="capture">
+  <label>Counterparty
+    <input formControlName="counterparty" list="cp" (input)="terms.next($any($event.target).value)" />
+    <datalist id="cp">
+      @for (c of suggestions(); track c.id) { <option [value]="c.name"></option> }
+    </datalist>
+  </label>
+  <label>Volume (MMBtu) <input type="number" formControlName="volumeMmbtu" /></label>
+  <label>Laycan start <input type="date" formControlName="laycanStart" /></label>
+  <label>Laycan end <input type="date" formControlName="laycanEnd" /></label>
+
+  <fieldset formArrayName="pricingLegs">
+    <legend>Pricing legs</legend>
+    @for (leg of pricingLegs.controls; track $index; let i = $index) {
+      <div [formGroupName]="i">
+        <input formControlName="indexName" aria-label="Index" />
+        <input type="number" formControlName="premiumUsdPerMmbtu" aria-label="Premium USD/MMBtu" />
+        <button type="button" (click)="removeLeg(i)">Remove</button>
+      </div>
+    }
+    <button type="button" (click)="addLeg()">Add leg</button>
+  </fieldset>
+
+  <button type="submit">Capture</button>
+  @if (form.errors?.['laycanOrder']) { <p class="error">Laycan start must be before the end.</p> }
+  @if (form.errors?.['laycanTooLong']) { <p class="error">Laycan window can be at most 30 days.</p> }
+</form>
+@if (lastCaptured(); as t) { <p class="ok">Captured {{ t.id }}</p> }

@@ -1,0 +1,15 @@
+{
+  "_note": "Day 17 mega case input. The blotter already holds T-26-031, T-26-032 and T-26-033. N-4 is a duplicate of N-1 (same broker fill). N-5 amends T-26-032.",
+  "existing": [
+    { "id": "T-26-031", "brokerFillId": "F-901", "counterparty": "Meridian LNG Supply", "side": "Buy", "volumeMmbtu": 1500000, "priceUsdPerMmbtu": 6.18, "version": 1 },
+    { "id": "T-26-032", "brokerFillId": "F-902", "counterparty": "Hoshino Gas", "side": "Sell", "volumeMmbtu": 1200000, "priceUsdPerMmbtu": 9.70, "version": 1 },
+    { "id": "T-26-033", "brokerFillId": "F-903", "counterparty": "Atlas Energy", "side": "Buy", "volumeMmbtu": 800000, "priceUsdPerMmbtu": 6.25, "version": 1 }
+  ],
+  "incoming": [
+    { "ref": "N-1", "id": "T-26-036", "brokerFillId": "F-960", "counterparty": "Northwind Trading", "side": "Sell", "volumeMmbtu": 512500, "priceUsdPerMmbtu": 9.55 },
+    { "ref": "N-2", "id": "T-26-037", "brokerFillId": "F-961", "counterparty": "Cedar LNG", "side": "Buy", "volumeMmbtu": 300000, "priceUsdPerMmbtu": 6.31 },
+    { "ref": "N-3", "id": "T-26-038", "brokerFillId": "F-962", "counterparty": "Baltic Gas", "side": "Sell", "volumeMmbtu": 250000, "priceUsdPerMmbtu": 9.62 },
+    { "ref": "N-4", "id": "T-26-039", "brokerFillId": "F-960", "counterparty": "Northwind Trading", "side": "Sell", "volumeMmbtu": 512500, "priceUsdPerMmbtu": 9.55 },
+    { "ref": "N-5", "id": "T-26-032", "amends": "T-26-032", "brokerFillId": "F-902", "counterparty": "Hoshino Gas", "side": "Sell", "volumeMmbtu": 1250000, "priceUsdPerMmbtu": 9.70 }
+  ]
+}

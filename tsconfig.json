@@ -35,6 +35,18 @@
     },
     {
       "path": "./projects/bug-pack/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/capture/tsconfig.app.json"
+    },
+    {
+      "path": "./projects/capture/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/blotter-dup/tsconfig.app.json"
+    },
+    {
+      "path": "./projects/blotter-dup/tsconfig.spec.json"
     }
   ]
 }

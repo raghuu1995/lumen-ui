@@ -1,0 +1,15 @@
+From: Kenji Watanabe (LNG Trading, Singapore)
+To: LUMEN support
+Date: Tue 16 Feb 2027 11:42 SGT
+Subject: Blotter shows my trade twice
+
+Hi team,
+
+After I click Capture the blotter shows my trade twice, and sometimes an old price.
+This morning I captured the Hoshino sale (1.2m MMBtu) once and I now see two rows for it.
+When I press Refresh the HH price sometimes jumps back to an older number.
+I am on the Singapore VPN, which is slow today.
+
+Can you check before the 14:00 risk cut-off? Risk is double counting my position.
+
+Kenji

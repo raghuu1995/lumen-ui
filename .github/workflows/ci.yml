@@ -21,8 +21,10 @@ jobs:
       - run: npm ci
       - run: npx ng build starter
       - run: npx ng build bug-pack
-      - name: No any in the starter
-        run: node tools/check-no-any.mjs projects/starter/src
+      - run: npx ng build capture
+      - run: npx ng build blotter-dup
+      - name: No any in the starter, capture and blotter-dup apps
+        run: node tools/check-no-any.mjs projects/starter/src projects/capture/src projects/blotter-dup/src
       - name: No any in the bug pack (only on the Find the Bug branch)
         if: startsWith(github.ref_name, 'ex/T16-ex2')
         run: node tools/check-no-any.mjs projects/bug-pack/src

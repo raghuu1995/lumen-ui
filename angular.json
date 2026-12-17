@@ -141,6 +141,148 @@
           "builder": "@angular/build:unit-test"
         }
       }
+    },
+    "capture": {
+      "projectType": "application",
+      "schematics": {},
+      "root": "projects/capture",
+      "sourceRoot": "projects/capture/src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:application",
+          "options": {
+            "browser": "projects/capture/src/main.ts",
+            "tsConfig": "projects/capture/tsconfig.app.json",
+            "assets": [
+              {
+                "glob": "**/*",
+                "input": "projects/capture/public"
+              },
+              {
+                "glob": "**/*",
+                "input": "shared/data",
+                "output": "data"
+              }
+            ],
+            "styles": [
+              "projects/capture/src/styles.css"
+            ]
+          },
+          "configurations": {
+            "production": {
+              "budgets": [
+                {
+                  "type": "initial",
+                  "maximumWarning": "500kB",
+                  "maximumError": "1MB"
+                },
+                {
+                  "type": "anyComponentStyle",
+                  "maximumWarning": "4kB",
+                  "maximumError": "8kB"
+                }
+              ],
+              "outputHashing": "all"
+            },
+            "development": {
+              "optimization": false,
+              "extractLicenses": false,
+              "sourceMap": true
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "serve": {
+          "builder": "@angular/build:dev-server",
+          "configurations": {
+            "production": {
+              "buildTarget": "capture:build:production"
+            },
+            "development": {
+              "buildTarget": "capture:build:development"
+            }
+          },
+          "defaultConfiguration": "development",
+          "options": {
+            "proxyConfig": "proxy.conf.json"
+          }
+        },
+        "test": {
+          "builder": "@angular/build:unit-test"
+        }
+      }
+    },
+    "blotter-dup": {
+      "projectType": "application",
+      "schematics": {},
+      "root": "projects/blotter-dup",
+      "sourceRoot": "projects/blotter-dup/src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:application",
+          "options": {
+            "browser": "projects/blotter-dup/src/main.ts",
+            "tsConfig": "projects/blotter-dup/tsconfig.app.json",
+            "assets": [
+              {
+                "glob": "**/*",
+                "input": "projects/blotter-dup/public"
+              },
+              {
+                "glob": "**/*",
+                "input": "shared/data",
+                "output": "data"
+              }
+            ],
+            "styles": [
+              "projects/blotter-dup/src/styles.css"
+            ]
+          },
+          "configurations": {
+            "production": {
+              "budgets": [
+                {
+                  "type": "initial",
+                  "maximumWarning": "500kB",
+                  "maximumError": "1MB"
+                },
+                {
+                  "type": "anyComponentStyle",
+                  "maximumWarning": "4kB",
+                  "maximumError": "8kB"
+                }
+              ],
+              "outputHashing": "all"
+            },
+            "development": {
+              "optimization": false,
+              "extractLicenses": false,
+              "sourceMap": true
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "serve": {
+          "builder": "@angular/build:dev-server",
+          "configurations": {
+            "production": {
+              "buildTarget": "blotter-dup:build:production"
+            },
+            "development": {
+              "buildTarget": "blotter-dup:build:development"
+            }
+          },
+          "defaultConfiguration": "development",
+          "options": {
+            "proxyConfig": "proxy.conf.json"
+          }
+        },
+        "test": {
+          "builder": "@angular/build:unit-test"
+        }
+      }
     }
   }
 }
